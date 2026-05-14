@@ -1,0 +1,48 @@
+# HyreAgent.ai default CODEOWNERS template
+#
+# Copy this file to each repo's .github/CODEOWNERS and update the path-specific lines
+# to match the repo's structure. The default fallback (`*`) routes everything to the
+# maintainer until services are owned by named individuals.
+#
+# Syntax: https://docs.github.com/en/repositories/managing-your-repositories-settings-and-features/customizing-your-repository/about-code-owners
+
+# ── Default owner (fallback for unmatched files) ────────────────────────────────
+*       @Siddardth7
+
+# ── Org-level (this .github repo only) ──────────────────────────────────────────
+/profile/                   @Siddardth7
+/.github/                   @Siddardth7
+/SECURITY.md                @Siddardth7
+/CONTRIBUTING.md            @Siddardth7
+/CODE_OF_CONDUCT.md         @Siddardth7
+
+# ── Platform monorepo — per-service ownership (copy to platform/.github/CODEOWNERS) ─
+# /apps/api-gateway/        @Siddardth7
+# /services/auth/           @Siddardth7
+# /services/jobs/           @Siddardth7
+# /services/applications/   @Siddardth7
+# /services/ai/             @Siddardth7
+# /services/networking/     @Siddardth7
+# /services/scraping/       @Siddardth7
+# /services/notifications/  @Siddardth7
+# /services/platform/       @Siddardth7
+# /packages/                @Siddardth7
+# /tooling/                 @Siddardth7
+
+# ── Webapp ───────────────────────────────────────────────────────────────────────
+# /src/components/          @Siddardth7
+# /src/lib/                 @Siddardth7
+# /src/                     @Siddardth7
+
+# ── Extension ────────────────────────────────────────────────────────────────────
+# /extension/manifest.json  @Siddardth7
+# /extension/adapters/      @Siddardth7
+# /extension/background.js  @Siddardth7
+
+# ── Database ─────────────────────────────────────────────────────────────────────
+# /ddl/                     @Siddardth7
+# /dml/                     @Siddardth7
+# /migrations/              @Siddardth7
+
+# ── Infrastructure (high-blast-radius — require maintainer review on every change) ─
+# *                         @Siddardth7

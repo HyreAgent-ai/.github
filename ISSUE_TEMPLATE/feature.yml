@@ -1,0 +1,98 @@
+name: 🚀 Feature Request
+description: Propose a new feature or capability
+title: "[Feature] "
+labels: ["type/feature", "status/backlog"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for proposing a feature. Lead with the user problem, not the solution.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user problem does this solve? Who has this problem? Why now?
+      placeholder: |
+        Users on a slow connection see a blank screen for 5+ seconds while the PDF library loads,
+        even when they're not on a page that uses PDFs.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: A high-level sketch. Don't write the code; describe the behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches you weighed and why you didn't pick them
+
+  - type: dropdown
+    id: user-type
+    attributes:
+      label: Primary user
+      options:
+        - Beneficiary / job seeker
+        - Power user / heavy applicant
+        - Admin / operator
+        - Future: charity org partner
+        - Future: API consumer
+        - Internal / engineering
+    validations:
+      required: true
+
+  - type: dropdown
+    id: service
+    attributes:
+      label: Service area
+      options:
+        - webapp
+        - extension
+        - platform / api-gateway
+        - platform / auth
+        - platform / jobs
+        - platform / applications
+        - platform / ai
+        - platform / networking
+        - platform / scraping
+        - platform / notifications
+        - platform / observability
+        - resume-compiler
+        - database
+        - infrastructure
+        - docs / wiki
+        - cross-cutting
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Suggested priority
+      options:
+        - P0 — blocks public launch
+        - P1 — strongly improves user outcomes
+        - P2 — nice-to-have
+        - P3 — wishlist
+    validations:
+      required: true
+
+  - type: textarea
+    id: success
+    attributes:
+      label: Success criteria
+      description: How will we know this worked? Metrics, user signals, qualitative goals.
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
+      description: Mockups, references, prior art, related issues

@@ -1,0 +1,94 @@
+name: 🔒 Security Issue (non-vulnerability)
+description: Security hardening, compliance task, or audit finding. NOT for vulnerabilities — see SECURITY.md
+title: "[Security] "
+labels: ["type/security", "status/backlog", "priority/P1"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > ⚠️ **Do not file vulnerabilities here.** For security disclosures, see [SECURITY.md](https://github.com/HyreAgent-ai/.github/blob/main/SECURITY.md).
+        > This template is for hardening tasks, compliance work, and tracking findings from completed audits.
+
+  - type: textarea
+    id: finding
+    attributes:
+      label: Finding / risk description
+      description: What is the security or compliance gap? Cite finding ID if from an audit (e.g., CODE-11, AI-01, RELI-08).
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: What could happen if this stays unfixed? Who/what is at risk?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - CRITICAL — exploitable today by unauthenticated attacker OR regulatory exposure
+        - HIGH — concrete attack path with bounded preconditions
+        - MEDIUM — hardening gap; not currently exploited
+        - LOW — polish / hygiene
+        - INFO — documentation / awareness
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Authentication / authorization (OWASP API2, API1)
+        - Authorization at object level (BOLA — OWASP API1)
+        - Authorization at function level (BFLA — OWASP API5)
+        - Mass assignment (OWASP API3)
+        - Unrestricted resource consumption / cost (OWASP API4)
+        - SSRF / unsafe outbound (OWASP API7)
+        - Misconfiguration (OWASP API8)
+        - Inventory management (OWASP API9)
+        - Unsafe consumption of APIs (OWASP API10)
+        - Prompt injection (OWASP LLM01)
+        - Insecure LLM output handling (OWASP LLM02)
+        - Sensitive information disclosure (OWASP LLM06)
+        - Secrets / key management
+        - Privacy / GDPR / CCPA
+        - Compliance (Chrome Web Store, licensing, ToS)
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: fix
+    attributes:
+      label: Proposed fix
+      description: Exact action — file:line, command, or design change. Avoid "improve X" — be concrete.
+    validations:
+      required: true
+
+  - type: textarea
+    id: verify
+    attributes:
+      label: How to verify the fix landed
+      description: Reproducible command, query, or test
+    validations:
+      required: true
+
+  - type: dropdown
+    id: service
+    attributes:
+      label: Service area
+      options:
+        - webapp
+        - extension
+        - platform
+        - resume-compiler
+        - database
+        - infrastructure
+        - cross-cutting
+    validations:
+      required: true

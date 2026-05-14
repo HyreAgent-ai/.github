@@ -1,0 +1,104 @@
+name: 🐛 Bug Report
+description: Report something that's broken or behaving incorrectly
+title: "[Bug] "
+labels: ["type/bug", "status/backlog"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for filing a bug. Please fill out every section.
+        Security vulnerabilities — **do not** open here. See [SECURITY.md](https://github.com/HyreAgent-ai/.github/blob/main/SECURITY.md).
+
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: One sentence describing the bug
+      placeholder: "Mark Applied button shows success but doesn't update the database"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      description: The behavior you expected
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What actually happened?
+      description: Include exact error messages, status codes, screenshots
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction steps
+      description: Minimal reproduction. Include URLs, payloads, exact clicks.
+      placeholder: |
+        1. Open https://hyreagent.ai/jobs/123
+        2. Click "Mark Applied"
+        3. Refresh the page
+        4. Observe: row is missing
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity (your best guess; maintainers will confirm)
+      options:
+        - P0 — data loss or service down
+        - P1 — major feature broken, no workaround
+        - P2 — feature broken, workaround exists
+        - P3 — minor / cosmetic
+    validations:
+      required: true
+
+  - type: dropdown
+    id: service
+    attributes:
+      label: Service affected
+      options:
+        - webapp (SPA)
+        - extension (Chrome)
+        - platform / api-gateway
+        - platform / auth
+        - platform / jobs
+        - platform / applications
+        - platform / ai
+        - platform / networking
+        - platform / scraping
+        - platform / notifications
+        - platform / observability
+        - resume-compiler (Cloud Run)
+        - database
+        - infrastructure
+        - docs
+        - unsure
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser version, OS, repo SHA, deployment URL
+      placeholder: "Chrome 138, macOS 15.2, hyreagent.ai (prod)"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / network requests / console output
+      description: Paste relevant logs. Redact PII and tokens.
+      render: shell
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
+      description: Anything else that helps reproduce or diagnose

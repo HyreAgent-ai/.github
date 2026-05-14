@@ -1,0 +1,56 @@
+name: 📖 Docs Update
+description: A documentation-only change (README, wiki, ADR, comments)
+title: "[Docs] "
+labels: ["type/docs", "status/backlog"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs to change
+      description: Exact file or wiki page + the gap or error
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of doc change
+      options:
+        - New wiki page
+        - Wiki page revision
+        - README update
+        - New ADR
+        - ADR amendment
+        - CHANGELOG entry
+        - Inline code comments
+        - API reference
+        - Tutorial / how-to
+    validations:
+      required: true
+
+  - type: dropdown
+    id: repo
+    attributes:
+      label: Target repo
+      options:
+        - docs (general / wiki)
+        - webapp
+        - extension
+        - platform
+        - resume-compiler
+        - database
+        - infrastructure
+        - prod
+        - proj
+        - ux
+        - qa
+        - security
+        - .github (org-level)
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
+      description: Linked PR, related discussion, screenshots of the gap

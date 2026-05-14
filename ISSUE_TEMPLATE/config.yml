@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔐 Security vulnerability disclosure
+    url: https://github.com/HyreAgent-ai/.github/blob/main/SECURITY.md
+    about: Vulnerabilities go through GitHub Security Advisories — NOT a public issue.
+  - name: 💬 Community discussion
+    url: https://github.com/orgs/HyreAgent-ai/discussions
+    about: Questions, ideas, and design conversations.
+  - name: 📖 Architecture & wiki
+    url: https://github.com/HyreAgent-ai/docs/wiki
+    about: Read the architecture, ADRs, and onboarding docs before filing.

@@ -1,0 +1,78 @@
+name: 🛠 Task
+description: A concrete piece of engineering work derived from a feature, audit finding, or refactor
+title: "[Task] "
+labels: ["type/task", "status/backlog"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What needs to be done. Include file paths, line numbers, exact behavior change.
+    validations:
+      required: true
+
+  - type: textarea
+    id: parent
+    attributes:
+      label: Parent issue / spec / finding
+      description: Link to the parent feature, audit finding ID (e.g., RELI-04), or PRD section
+      placeholder: "Closes part of #42 / from audit finding RELI-04"
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Checkable conditions. Be specific.
+      value: |
+        - [ ]
+        - [ ] Tests cover the new behavior
+        - [ ] Documentation updated where applicable
+        - [ ] CI green
+    validations:
+      required: true
+
+  - type: dropdown
+    id: size
+    attributes:
+      label: Estimated size
+      options:
+        - XS — under 30 minutes
+        - S — under 2 hours
+        - M — half a day
+        - L — 1-2 days
+        - XL — needs to be split
+    validations:
+      required: true
+
+  - type: dropdown
+    id: service
+    attributes:
+      label: Service area
+      options:
+        - webapp
+        - extension
+        - platform / api-gateway
+        - platform / auth
+        - platform / jobs
+        - platform / applications
+        - platform / ai
+        - platform / networking
+        - platform / scraping
+        - platform / notifications
+        - platform / observability
+        - resume-compiler
+        - database
+        - infrastructure
+        - docs
+    validations:
+      required: true
+
+  - type: textarea
+    id: how-to-verify
+    attributes:
+      label: How to verify (post-merge)
+      description: Reproducible check that proves the task is done. Command, URL, or query.
+    validations:
+      required: true
